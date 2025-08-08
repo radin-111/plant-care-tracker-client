@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+a.active{
+  @apply text-sky-300;
+  @apply underline
+}
